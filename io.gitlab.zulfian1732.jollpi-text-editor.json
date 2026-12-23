@@ -1,7 +1,7 @@
 {
     "app-id": "io.gitlab.zulfian1732.jollpi-text-editor",
     "runtime": "org.gnome.Platform",
-    "runtime-version": "49",
+    "runtime-version": "51",
     "sdk": "org.gnome.Sdk",
     "command": "jollpi",
     "finish-args": [
@@ -26,8 +26,8 @@
                 {
                     "type": "git",
                     "url": "https://gitlab.com/zulfian1732/jollpi-text-editor",
-                    "tag": "v3.0.10",
-                    "commit": "7935cfd1996b945f8e105d8be463bed417c1e03d"
+                    "tag": "v3.0.11",
+                    "commit": "efa19a338ff8986cc344c4d3a7ed70b538eb591d"
                 }
             ]
         }
