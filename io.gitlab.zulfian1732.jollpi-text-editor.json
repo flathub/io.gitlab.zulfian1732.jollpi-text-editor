@@ -26,8 +26,7 @@
                 {
                     "type": "git",
                     "url": "https://gitlab.com/zulfian1732/jollpi-text-editor",
-                    "tag": "v3.0.11",
-                    "commit": "efa19a338ff8986cc344c4d3a7ed70b538eb591d"
+                    "commit": "21671f89cd367bde7941820f5fb89d92aa85a569"
                 }
             ]
         }
